@@ -1,0 +1,33 @@
+{
+  "_catatan": "CONTOH — SELURUH NILAI FIKTIF. Saksi tetap = pegawai kantor PPAT, dirujuk dari 00_data.json lewat kodenya. NIK di sini sengaja dibuat konsisten dengan tanggal lahir dan jenis kelamin supaya Test-DataAkta.ps1 lolos (digit 7-12 = DDMMYY, tanggal +40 untuk perempuan).",
+
+  "BUDI": {
+    "sebutan": "Tuan",
+    "nama": "BUDI PRASETYO",
+    "tempat_lahir": "Bandung",
+    "tgl_lahir": "1990-05-10",
+    "kewarganegaraan": "Warga Negara Indonesia",
+    "kota": "Kota Contoh",
+    "alamat": "Jalan Melati Nomor 12",
+    "rt": "003",
+    "rw": "007",
+    "kelurahan": "Sukamaju",
+    "kecamatan": "Cibaru",
+    "nik": "3204011005900001"
+  },
+
+  "RATNA": {
+    "sebutan": "Nyonya",
+    "nama": "RATNA SARI",
+    "tempat_lahir": "Semarang",
+    "tgl_lahir": "1988-11-22",
+    "kewarganegaraan": "Warga Negara Indonesia",
+    "kota": "Kota Contoh",
+    "alamat": "Jalan Kenanga Nomor 8",
+    "rt": "005",
+    "rw": "002",
+    "kelurahan": "Sukamaju",
+    "kecamatan": "Cibaru",
+    "nik": "3204016211880002"
+  }
+}

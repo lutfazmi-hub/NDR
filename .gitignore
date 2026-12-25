@@ -1,0 +1,52 @@
+# =============================================================================
+# DATA PRIBADI — JANGAN PERNAH DI-COMMIT
+# =============================================================================
+# Isi folder-folder ini adalah data pribadi klien dan pihak ketiga: KTP, Kartu
+# Keluarga, akta nikah, akta kelahiran, NPWP, sertipikat tanah, SP3K, dan
+# rekening koran. Sekali masuk ke riwayat Git, salinannya sulit dihapus bersih
+# meskipun berkasnya dihapus di commit berikutnya.
+
+# Pola berawalan "/" ditambatkan ke akar proyek, supaya TIDAK ikut mengunci
+# salinan contohnya sendiri di 05_Contoh/ (tanpa "/" di depan, pola git cocok
+# di kedalaman berapa pun — persis yang membuat 05_Contoh/01_Master-Data/
+# ikut terkunci sebelum baris ini diperbaiki).
+
+# Berkas transaksi per klien.
+/02_Berkas/
+
+# Dokumen kantor dan legalitas developer — memuat KTP direktur dan akta perseroan.
+/Knowledge/
+
+# Dokumen sumber yang dipakai membangun template — memuat akta sungguhan.
+/Contoh DOkumen/
+
+# Buku daftar akta dan laporan bulanan.
+/03_Buku/
+
+# Master data asli memuat NIK PPAT, NIK saksi kantor, NIK direktur developer,
+# dan NIK pejabat bank. Versi contoh yang aman ada di 05_Contoh/01_Master-Data/.
+/01_Master-Data/
+
+# Skrip pembangun template. Cara kerjanya mengganti teks akta sumber satu per
+# satu, sehingga peta penggantiannya MEMUAT NAMA, NIK, TANGGAL LAHIR, DAN
+# ALAMAT ORANG SUNGGUHAN apa adanya. Skrip ini juga tidak berguna di hasil
+# clone, karena akta sumbernya ada di folder yang terkunci di atas.
+04_Script/Build-TemplateAJB.ps1
+04_Script/Build-TemplateAJB-Podomoro.ps1
+
+# Dokumentasi kerja internal: memuat nama klien, nomor akta, temuan pajak, dan
+# rincian legalitas developer. Versi repositori yang bersih ada di README.md.
+README-OTOMASI.md
+
+# =============================================================================
+# Berkas kerja dan sampah
+# =============================================================================
+# Cadangan bertanda waktu dari Repair-FormatAkta.ps1 dan skrip build template.
+*.bak
+
+# Berkas kunci sementara Microsoft Word.
+~$*
+
+*.tmp
+Thumbs.db
+desktop.ini

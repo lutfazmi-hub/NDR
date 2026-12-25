@@ -1,0 +1,24 @@
+{
+  "_catatan": "CONTOH — SELURUH NILAI FIKTIF. Salin ke 01_Master-Data/ppat.json lalu ganti dengan data kantor yang sebenarnya. Jangan commit berkas yang sudah berisi data asli.",
+
+  "nama": "SRI HANDAYANI",
+  "nama_singkat": "SRI HANDAYANI, S.H., M.Kn.",
+  "gelar_panjang": "Sarjana Hukum, Magister Kenotariatan",
+  "daerah_kerja": "Kabupaten Contoh",
+  "sk_nomor": "000/Kep-00.0/I/2010",
+  "sk_tanggal": "2010-01-04",
+  "alamat_kantor": "Jalan Mawar Nomor 1, Kabupaten Contoh",
+  "kode_pos": "40000",
+  "telepon": "(000) 0000000",
+  "faksimile": "(000) 0000000",
+
+  "tgl_lahir": "1980-01-15",
+  "nik": "3204011501800001",
+  "email": "kantor@contoh.test",
+
+  "elektronik": {
+    "nama_pengguna_bpn": "contohppat",
+    "domisili_elektronik": "Jalan Mawar Nomor 1, Kabupaten Contoh",
+    "_catatan": "Dipakai pada Surat Pernyataan Pertanggungjawaban Keabsahan dan Kebenaran Dokumen saat mengunggah akta ke sistem elektronik Kantor Pertanahan."
+  }
+}

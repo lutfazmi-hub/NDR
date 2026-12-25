@@ -1,0 +1,69 @@
+{
+  "_catatan": "CONTOH — SELURUH NILAI FIKTIF. Kreditor. Belum dipakai AJB, disiapkan untuk SKMHT & APHAT. Anggaran dasar dan pejabat penanda tangan WAJIB sesuai yang berlaku pada tanggal akta.",
+
+  "_catatan_rasio": "rasio_nilai_tanggungan BERBEDA TIAP BANK. Dari berkas nyata kantor: BTN 1,5 - CIMB Niaga 1,25 - BNI 1,1. Jangan pakai satu angka untuk semua bank; selalu ikuti SP3K, SKK, atau Perjanjian Kredit berkas yang bersangkutan.",
+
+  "BANKCONTOH": {
+    "nama_pt": "PT. BANK CONTOH (Persero) Tbk",
+    "kedudukan": "Jakarta",
+    "kantor_pusat": "Jalan Jenderal Contoh Nomor 1, Jakarta 10000",
+    "rasio_nilai_tanggungan": 1.25,
+
+    "akta_pendirian": {
+      "tanggal": "1992-07-31",
+      "nomor": "136",
+      "notaris": "SUTRISNO HADI",
+      "gelar_notaris": "Sarjana Hukum",
+      "kedudukan_notaris": "Jakarta"
+    },
+
+    "perubahan_terakhir": {
+      "jenis": "Akta Pernyataan Keputusan Rapat Umum Pemegang Saham Tahunan",
+      "tanggal": "2025-03-26",
+      "nomor": "47",
+      "notaris": "DEWI ANGGRAINI",
+      "gelar_notaris": "Sarjana Hukum, Magister Kenotariatan",
+      "kedudukan_notaris": "Jakarta Selatan",
+      "sk_kemenkum_nomor": "AHU-AH.01.03-0000000",
+      "sk_kemenkum_tanggal": "2025-04-24"
+    },
+
+    "akta_kuasa": {
+      "tanggal": "2012-10-18",
+      "nomor": "30",
+      "notaris": "GUNAWAN SALIM",
+      "gelar_notaris": "Sarjana Hukum",
+      "kedudukan_notaris": "Jakarta"
+    },
+
+    "unit": {
+      "CONTOH-CABANG": {
+        "nama": "Kantor Cabang Contoh",
+        "alamat": "Jalan Merdeka Nomor 5, Kabupaten Contoh",
+        "telepon": "(000) 0000001"
+      }
+    },
+
+    "pejabat": {
+      "PEJABAT-CONTOH": {
+        "sebutan": "Tuan",
+        "nama": "DIMAS PRATAMA",
+        "jabatan": "Consumer Lending Unit Head",
+        "cabang": "Kantor Cabang Contoh",
+        "tempat_lahir": "Bandung",
+        "tgl_lahir": "1981-02-14",
+        "kewarganegaraan": "Warga Negara Indonesia",
+        "pekerjaan": "Karyawan Badan Usaha Milik Negara (BUMN)",
+        "kabupaten": "Kabupaten Contoh",
+        "alamat": "Jalan Merdeka Nomor 5",
+        "rt": "006",
+        "rw": "001",
+        "desa": "Sukamaju",
+        "kecamatan": "Cibaru",
+        "nik": "3204011402810007",
+        "sk_jabatan_nomor": "00/DIR/KC-CTH/2024",
+        "sk_jabatan_tanggal": "2024-01-02"
+      }
+    }
+  }
+}

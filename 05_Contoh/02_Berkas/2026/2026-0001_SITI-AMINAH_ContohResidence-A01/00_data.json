@@ -1,0 +1,156 @@
+{
+  "_catatan": "CONTOH — SELURUH NILAI FIKTIF. Berkas ini sengaja dibuat agar Test-DataAkta.ps1 lolos tanpa satu pun temuan FATAL, supaya bisa dipakai menguji pemasangan. Salin ke 02_Berkas/2026/... lalu ganti isinya.",
+
+  "berkas": {
+    "kode": "2026-0001",
+    "nama": "SITI AMINAH - Contoh Residence Blok A Nomor 01",
+    "ppat": "01_Master-Data/ppat.json",
+    "template": "AJB",
+    "_catatan_template": "Isi \"AJB-PODOMORO\" kalau penjualnya diwakili dua penghadap - lihat CONTOHDEV2 di developer.json."
+  },
+
+  "akta": {
+    "AJB": {
+      "nomor": "0001/2026",
+      "tanggal": "2026-03-02",
+      "lembar": "Lembar Kedua",
+      "penanggung_biaya": "Pihak Kedua"
+    },
+    "SKMHT": {
+      "nomor": "0002/2026",
+      "tanggal": "2026-03-03",
+      "lembar": "Lembar Pertama"
+    },
+    "APHAT": {
+      "nomor": "0015/2026",
+      "tanggal": "2026-03-10",
+      "lembar": "Lembar Salinan"
+    }
+  },
+
+  "penjual": {
+    "tipe": "badan_hukum",
+    "ref_developer": "CONTOHDEV"
+  },
+
+  "pembeli": {
+    "tipe": "perorangan",
+    "sebutan": "Nyonya",
+    "nama": "SITI AMINAH",
+    "gelar": "",
+    "tempat_lahir": "Cirebon",
+    "tgl_lahir": "1992-07-15",
+    "kewarganegaraan": "Warga Negara Indonesia",
+    "pekerjaan": "Karyawan Swasta",
+    "kabupaten": "Kabupaten Contoh",
+    "alamat": "Jalan Teratai Nomor 21",
+    "rt": "002",
+    "rw": "005",
+    "desa": "Sukamaju",
+    "kecamatan": "Cibaru",
+    "nik": "3204015507920004",
+    "npwp": "00.000.000.0-000.000",
+
+    "pasangan": {
+      "ada": true,
+      "status": "suami",
+      "sebutan": "Tuan",
+      "nama": "AGUS RIYANTO",
+      "tempat_lahir": "Solo",
+      "tgl_lahir": "1990-02-20",
+      "pekerjaan": "Karyawan Swasta",
+      "kabupaten": "Kabupaten Contoh",
+      "alamat": "Jalan Teratai Nomor 21",
+      "rt": "002",
+      "rw": "005",
+      "desa": "Sukamaju",
+      "kecamatan": "Cibaru",
+      "nik": "3204012002900005",
+      "_catatan": "Template AJB tidak memuat persetujuan pasangan pembeli. Disiapkan untuk SKMHT dan APHT."
+    },
+
+    "keluarga": {
+      "kk_nomor": "3204010000000001",
+      "kk_kepala_keluarga": "AGUS RIYANTO",
+      "akta_nikah_nomor": "0001/01/I/2018",
+      "akta_nikah_tanggal": "2018-01-20",
+      "akta_nikah_kua": "Kantor Urusan Agama Kecamatan Cibaru, Kabupaten Contoh"
+    }
+  },
+
+  "objek": {
+    "jenis_hak": "Hak Guna Bangunan",
+    "nomor_hak": "01234/Desa Sukamaju",
+    "nomor_hak_induk": "00567/Sukamaju",
+    "nib": "10.00.000012345.0",
+    "berakhir_hak": "2055-06-30",
+    "surat_ukur": {
+      "nomor": "00123/Sukamaju/2024",
+      "tanggal": "2024-08-12"
+    },
+    "luas_m2": 90,
+    "luas_bangunan_m2": 45,
+    "nop_sppt": "00.00.000.000.000-0000.0",
+    "njop_bumi_m2": 1200000,
+    "njop_bangunan_m2": 1500000,
+    "njop_pbb": 175500000,
+    "edisi": "",
+    "tertulis_atas_nama": "PERSEROAN TERBATAS CONTOH GRIYA SEJAHTERA BADAN HUKUM INDONESIA BERKEDUDUKAN DI KABUPATEN CONTOH",
+
+    "letak": {
+      "provinsi": "Jawa Barat",
+      "kabupaten": "Contoh",
+      "kecamatan": "Cibaru",
+      "desa": "Sukamaju",
+      "blok": "A Nomor 01"
+    },
+
+    "turutan": "Sebidang tanah dan diatasnya berdiri sebuah bangunan yang dikenal dengan Komplek Perumahan Contoh Residence Blok A Nomor 01",
+
+    "hak_tanggungan_melekat": { "ada": false }
+  },
+
+  "transaksi": {
+    "harga": 500000000,
+    "njop": 175500000
+  },
+
+  "pajak": {
+    "dasar_pengenaan_ajb": 500000000,
+
+    "bphtb": {
+      "npop": 500000000,
+      "npoptkp": 80000000,
+      "npopkp": 420000000,
+      "rencana_bayar": 21000000
+    },
+
+    "pph": {
+      "wajib_pajak": "PT. CONTOH GRIYA SEJAHTERA",
+      "npwp": "000000000000000",
+      "kode_akun": "411128",
+      "kode_jenis_setoran": "402",
+      "total_dibayar": 12500000
+    }
+  },
+
+  "kredit": {
+    "ref_bank": "BANKCONTOH",
+    "ref_unit": "CONTOH-CABANG",
+    "ref_pejabat": "PEJABAT-CONTOH",
+    "perjanjian_kredit": {
+      "nomor": "0000000000000000001",
+      "tanggal": "2026-03-03"
+    },
+    "sp3k_nomor": "e0000/00000/SP3K/II/2026",
+    "sp3k_tanggal": "2026-02-10",
+    "plafon": 400000000,
+    "nilai_tanggungan": 500000000,
+    "peringkat": "I (Pertama)",
+    "jangka_waktu_bulan": 180
+  },
+
+  "saksi": ["BUDI", "RATNA"],
+
+  "domisili": "Kabupaten Contoh"
+}

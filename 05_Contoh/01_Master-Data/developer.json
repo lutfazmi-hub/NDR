@@ -1,0 +1,175 @@
+{
+  "_catatan": "CONTOH — SELURUH NILAI FIKTIF. Dua pola penjual badan hukum didokumentasikan di sini: SATU wakil (template AJB) dan DUA penghadap (template AJB-PODOMORO). 'perubahan_terakhir' wajib diperbarui tiap ada RUPS, karena akta harus merujuk anggaran dasar yang berlaku pada TANGGAL AKTA.",
+
+  "CONTOHDEV": {
+    "_pola": "SATU wakil yang bertindak dalam jabatannya. Dipakai template AJB biasa.",
+
+    "nama_pt": "PT. CONTOH GRIYA SEJAHTERA",
+    "nama_pt_sertipikat": "PERSEROAN TERBATAS CONTOH GRIYA SEJAHTERA BADAN HUKUM INDONESIA BERKEDUDUKAN DI KABUPATEN CONTOH",
+    "kedudukan": "Kabupaten Contoh",
+    "npwp": "000000000000000",
+    "alamat_kantor": "Jalan Anggrek Nomor 10, Kabupaten Contoh",
+    "proyek": "Perumahan Contoh Residence, Desa Sukamaju, Kecamatan Cibaru, Kabupaten Contoh",
+
+    "akta_pendirian": {
+      "tanggal": "2015-04-20",
+      "nomor": "12",
+      "notaris": "AHMAD SUTRISNO",
+      "gelar_notaris": "Sarjana Hukum, Magister Kenotariatan",
+      "kedudukan_notaris": "Kabupaten Contoh",
+      "sk_pengesahan_nomor": "AHU-00000.AH.01.01.Tahun 2015",
+      "sk_pengesahan_tanggal": "2015-05-11"
+    },
+
+    "perubahan_terakhir": {
+      "jenis": "Akta Pernyataan Keputusan Rapat",
+      "tanggal": "2025-06-18",
+      "nomor": "45",
+      "notaris": "AHMAD SUTRISNO",
+      "gelar_notaris": "Sarjana Hukum, Magister Kenotariatan",
+      "kedudukan_notaris": "Kabupaten Contoh",
+      "sk_kemenkum_nomor": "AHU-0000000.AH.01.02.TAHUN 2025",
+      "sk_kemenkum_tanggal": "2025-07-02",
+      "status_sk": "yang telah mendapat persetujuan Menteri Hukum Republik Indonesia sebagaimana ternyata dalam Surat Keputusan Nomor AHU-0000000.AH.01.02.TAHUN 2025 tanggal 02-07-2025 (dua Juli duaribu duapuluh lima)"
+    },
+
+    "wakil": {
+      "sebutan": "Tuan",
+      "nama": "HENDRA WIJAYA",
+      "gelar": "Sarjana Ekonomi",
+      "gelar_singkat": "S.E.",
+      "jabatan": "Direktur Perseroan (mewakili Direksi)",
+      "tempat_lahir": "Surabaya",
+      "tgl_lahir": "1975-03-08",
+      "kewarganegaraan": "Warga Negara Indonesia",
+      "pekerjaan": "Wiraswasta",
+      "kabupaten": "Kabupaten Contoh",
+      "alamat": "Jalan Anggrek Nomor 10",
+      "rt": "001",
+      "rw": "004",
+      "desa": "Sukamaju",
+      "kecamatan": "Cibaru",
+      "nik": "3204010803750003"
+    }
+  },
+
+  "CONTOHDEV2": {
+    "_pola": "DUA penghadap: seorang Direktur Utama yang hadir sendiri, ditambah penerima kuasa yang mewakili Direktur lain. Dipakai template AJB-PODOMORO, yang membaca array 'penghadap' di bawah.",
+
+    "nama_pt": "PT. CONTOH MITRA PROPERTI",
+    "nama_pt_sertipikat": "PERSEROAN TERBATAS CONTOH MITRA PROPERTI BADAN HUKUM INDONESIA BERKEDUDUKAN DI KABUPATEN CONTOH",
+    "kedudukan": "Kabupaten Contoh",
+    "npwp": "000000000000001",
+    "alamat_kantor": "Jalan Cempaka Nomor 88, Kabupaten Contoh",
+    "proyek": "Perumahan Contoh Park, Desa Sukamaju, Kecamatan Cibaru, Kabupaten Contoh",
+
+    "akta_pendirian": {
+      "tanggal": "2012-09-05",
+      "nomor": "07",
+      "notaris": "LINA MARYANI",
+      "gelar_notaris": "Sarjana Hukum, Magister Humaniora",
+      "kedudukan_notaris": "Kota Contoh",
+      "sk_pengesahan_nomor": "AHU-11111.AH.01.01.Tahun 2012",
+      "sk_pengesahan_tanggal": "2012-10-01"
+    },
+
+    "perubahan_terakhir": {
+      "jenis": "Akta Pernyataan Keputusan Pemegang Saham",
+      "tanggal": "2025-08-14",
+      "nomor": "9",
+      "notaris": "LINA MARYANI",
+      "gelar_notaris": "Sarjana Hukum, Magister Humaniora",
+      "kedudukan_notaris": "Kota Contoh",
+      "sk_kemenkum_nomor": "AHU-1111111.AH.01.02.TAHUN 2025",
+      "sk_kemenkum_tanggal": "2025-09-02",
+      "status_sk": "yang telah mendapat persetujuan Menteri Hukum Republik Indonesia sebagaimana ternyata dalam Surat Keputusan Nomor AHU-1111111.AH.01.02.TAHUN 2025 tanggal 02-09-2025 (dua September duaribu duapuluh lima)"
+    },
+
+    "penghadap": [
+      {
+        "peran": "langsung",
+        "jabatan": "Direktur Utama",
+        "_catatan": "Hadir sendiri, bertindak dalam jabatannya.",
+        "orang": {
+          "sebutan": "Tuan",
+          "nama": "SURYA DARMAWAN",
+          "tempat_lahir": "Medan",
+          "tgl_lahir": "1968-12-03",
+          "kewarganegaraan": "Warga Negara Indonesia",
+          "pekerjaan": "Wiraswasta",
+          "kabupaten": "Kota Contoh",
+          "alamat": "Jalan Cempaka Nomor 88",
+          "rt": "002",
+          "rw": "006",
+          "desa": "Sukamaju",
+          "kecamatan": "Cibaru",
+          "nik": "3204010312680004"
+        }
+      },
+      {
+        "peran": "kuasa",
+        "_catatan": "Hadir selaku penerima kuasa, mewakili Direktur.",
+        "orang": {
+          "sebutan": "Tuan",
+          "nama": "ANDI KURNIAWAN",
+          "tempat_lahir": "Palembang",
+          "tgl_lahir": "1983-06-25",
+          "kewarganegaraan": "Warga Negara Indonesia",
+          "pekerjaan": "Karyawan Swasta",
+          "kabupaten": "Kota Contoh",
+          "alamat": "Jalan Dahlia Nomor 3",
+          "rt": "004",
+          "rw": "009",
+          "desa": "Sukamaju",
+          "kecamatan": "Cibaru",
+          "wilayah_sebutan": "Kelurahan",
+          "nik": "3204012506830005"
+        },
+        "kuasa": {
+          "tanggal": "2026-01-15",
+          "nomor": "21",
+          "notaris": "BAMBANG HARTONO",
+          "gelar_notaris": "Sarjana Hukum",
+          "kedudukan_notaris": "Jakarta"
+        },
+        "pemberi": {
+          "jabatan": "Direktur",
+          "sebutan": "Tuan",
+          "nama": "RUDI HERMAWAN",
+          "tempat_lahir": "Yogyakarta",
+          "tgl_lahir": "1979-09-17",
+          "kewarganegaraan": "Warga Negara Indonesia",
+          "pekerjaan": "Karyawan Swasta",
+          "kabupaten": "Kota Contoh",
+          "alamat": "Jalan Flamboyan Nomor 45",
+          "rt": "007",
+          "rw": "003",
+          "desa": "Sukamaju",
+          "kecamatan": "Cibaru",
+          "wilayah_sebutan": "Kelurahan",
+          "nik": "3204011709790006"
+        }
+      }
+    ],
+
+    "wakil": {
+      "_catatan": "Dipakai hanya kalau template AJB biasa yang dipilih. Isinya disamakan dengan penghadap pertama.",
+      "sebutan": "Tuan",
+      "nama": "SURYA DARMAWAN",
+      "gelar": "",
+      "gelar_singkat": "",
+      "jabatan": "Direktur Utama Perseroan (mewakili Direksi)",
+      "tempat_lahir": "Medan",
+      "tgl_lahir": "1968-12-03",
+      "kewarganegaraan": "Warga Negara Indonesia",
+      "pekerjaan": "Wiraswasta",
+      "kabupaten": "Kota Contoh",
+      "alamat": "Jalan Cempaka Nomor 88",
+      "rt": "002",
+      "rw": "006",
+      "desa": "Sukamaju",
+      "kecamatan": "Cibaru",
+      "nik": "3204010312680004"
+    }
+  }
+}

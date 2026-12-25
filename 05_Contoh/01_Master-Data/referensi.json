@@ -1,0 +1,42 @@
+{
+  "_catatan": "CONTOH — nilai wilayah fiktif. Tarif pajak dan kaidah hak tanggungan di bawah ini NYATA dan boleh dipakai apa adanya; yang perlu diganti hanya nama wilayah dan NPOPTKP daerah Anda.",
+
+  "pengadilan_negeri": {
+    "Kabupaten Contoh": "Pengadilan Negeri Kelas I A Contoh di Kabupaten Contoh"
+  },
+
+  "pengadilan_agama": {
+    "Kabupaten Contoh": "Pengadilan Agama Contoh",
+    "_catatan": "Dipakai untuk pembiayaan syariah. Perjanjian pembiayaan syariah biasanya memilih Pengadilan Agama, sedangkan APHT-nya tetap memilih Pengadilan Negeri. Periksa forum mana yang dipakai tiap akta."
+  },
+
+  "kantor_pertanahan": {
+    "Kabupaten Contoh": "Kepala Kantor Pertanahan Kabupaten Contoh"
+  },
+
+  "pajak": {
+    "pph_final_persen": 2.5,
+    "bphtb_persen": 5,
+    "njoptkp_default": 80000000,
+    "njoptkp_per_daerah": {
+      "Kabupaten Contoh": 80000000
+    },
+    "kode_akun_pph_phtb": "411128",
+    "kode_jenis_setoran_pph_phtb": "402",
+    "_catatan": "NPOPTKP berbeda tiap daerah; BPHTB = 5% x (harga transaksi atau NJOP, mana yang lebih tinggi, dikurangi NPOPTKP).",
+    "_aturan_dasar_pengenaan": "DASAR PENGENAAN PPh DAN BPHTB HARUS ANGKA YANG SAMA, yaitu harga yang tertulis di AJB. Kalau berbeda, salah satu kurang bayar dan bisa ditagih."
+  },
+
+  "hak_tanggungan": {
+    "rasio_nilai_tanggungan_default": 1.5,
+    "_catatan": "RASIO BERBEDA TIAP BANK - jangan dipakai sebagai angka baku. Dipakai hanya kalau bank yang bersangkutan belum punya 'rasio_nilai_tanggungan' sendiri di bank.json.",
+    "_terverifikasi": "Dari berkas nyata kantor: BTN 1,5 - CIMB Niaga 1,25 - BNI 1,1. Selalu ikuti SP3K atau Perjanjian Kredit berkas yang bersangkutan."
+  },
+
+  "jenis_hak": [
+    "Hak Milik",
+    "Hak Guna Bangunan",
+    "Hak Guna Usaha",
+    "Hak Pakai"
+  ]
+}
